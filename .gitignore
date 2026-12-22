@@ -9,3 +9,36 @@ sign_aab.js
 scratch/
 .gradle/
 build/
+
+# Signing keys, secrets, and env files
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.crt
+signing-key-info.txt
+.env
+.env.*
+
+# Android / Play Store build artifacts & packages
+*.aab
+*.apk
+*.idsig
+*.zip
+SoundCover - Google Play package (1)/
+사운드커버 - Google Play package (1)/
+twa-manifest.json
+manifest-checksum.txt
+
+# Internal notes, dev/test pages, and unused raw media
+TOMORROW_PLAN.md
+test.html
+test_flush.html
+icon_preview.html
+Readme.html
+sw_v2000.js
+generate_assets.js
+image/
+icon_sample_*.png
+
